@@ -1,0 +1,14 @@
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\bin\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.exe
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\bin\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.deps.json
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\bin\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.runtimeconfig.json
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\bin\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.dll
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\bin\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.pdb
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.AssemblyInfoInputs.cache
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.AssemblyInfo.cs
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.csproj.CoreCompileInputs.cache
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.dll
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\refint\Prb.Inleiding.HelloWorlds.Cons.dll
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.pdb
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\Prb.Inleiding.HelloWorlds.Cons.genruntimeconfig.cache
+C:\Users\bogda\OneDrive\Desktop\C#\Prb.Inleiding.HelloWorlds\Prb.Inleiding.HelloWorlds.Cons\obj\Debug\net8.0\ref\Prb.Inleiding.HelloWorlds.Cons.dll
